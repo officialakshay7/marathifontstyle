@@ -1,9 +1,4 @@
-# 1. Apex and HTTPS Normalization
-http://marathifontstyle.co.in/*   https://marathifontstyle.co.in/:splat 301!
-http://www.marathifontstyle.co.in/*  https://marathifontstyle.co.in/:splat 301!
-https://www.marathifontstyle.co.in/*  https://marathifontstyle.co.in/:splat 301!
-
-# 2. Strip .html extensions (301 Permanently)
+# 1. Strip .html extensions (301 Permanently)
 /index.html                           /                                 301
 /fonts/unicode-converter.html         /fonts/unicode-converter          301
 /fonts/krutidev-converter.html        /fonts/krutidev-converter         301
@@ -12,14 +7,14 @@ https://www.marathifontstyle.co.in/*  https://marathifontstyle.co.in/:splat 301!
 /fonts/font-pairing-tool.html         /fonts/font-pairing-tool          301
 /fonts/reverse-transliteration.html   /fonts/reverse-transliteration    301
 
-# 3. Blog clean URLs
+# 2. Blog clean URLs
 /blog/index.html                      /blog/                            301
 /blog/:slug.html                      /blog/:slug                       301
 
-# 4. Pages clean URLs
+# 3. Pages clean URLs
 /pages/:page.html                     /pages/:page                      301
 
-# 5. Internal Rewrites (Serve static file when clean path is requested)
+# 4. Internal Rewrites (Serve static file when clean path is requested)
 /fonts/unicode-converter              /fonts/unicode-converter.html     200
 /fonts/krutidev-converter             /fonts/krutidev-converter.html    200
 /fonts/numeral-converter              /fonts/numeral-converter.html     200
@@ -28,3 +23,6 @@ https://www.marathifontstyle.co.in/*  https://marathifontstyle.co.in/:splat 301!
 /fonts/reverse-transliteration        /fonts/reverse-transliteration.html 200
 /blog/:slug                           /blog/:slug.html                  200
 /pages/:page                          /pages/:page.html                 200
+
+# 5. Custom 404
+/*                                    /404.html                         404
