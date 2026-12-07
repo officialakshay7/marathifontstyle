@@ -1,6 +1,7 @@
 # 1. Apex and HTTPS Normalization
-http://marathifontstyle.com/*   https://marathifontstyle.com/:splat 301!
-https://www.marathifontstyle.com/*  https://marathifontstyle.com/:splat 301!
+http://marathifontstyle.co.in/*   https://marathifontstyle.co.in/:splat 301!
+http://www.marathifontstyle.co.in/*  https://marathifontstyle.co.in/:splat 301!
+https://www.marathifontstyle.co.in/*  https://marathifontstyle.co.in/:splat 301!
 
 # 2. Strip .html extensions (301 Permanently)
 /index.html                           /                                 301
